@@ -30,6 +30,6 @@ describe AdventOfCode::Year2027::Day01::Part2 do
       DATA
     end
 
-    it { is_expected.to eq 193050 }
+    it { is_expected.to eq 193_050 }
   end
 end
